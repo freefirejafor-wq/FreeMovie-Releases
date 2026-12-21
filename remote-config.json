@@ -1,10 +1,10 @@
 {
-  "configVersion": 1,
-  "updatedAt": "2026-12-21T13:00:00Z",
-  "latestVersionCode": 127,
-  "latestVersionName": "2.27",
-  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.27/FreeMovie-Mobile-release.apk",
-  "changelog": "\u2022 Compact MovieBox player UI & seekbar\n\u2022 Live Draggable PiP & System PiP\n\u2022 Real-time Firebase Analytics, Crashlytics & FCM Push ready\n\u2022 MovieBox-style Rich Poster Notifications + Daily Auto Smart Push\n\u2022 In-App & Web Admin Panel + Online Auto-Updater",
+  "configVersion": 2,
+  "updatedAt": "2026-12-21T16:17:14Z",
+  "latestVersionCode": 128,
+  "latestVersionName": "2.28",
+  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.28/FreeMovie-Mobile-release.apk",
+  "changelog": "\u2022 Browser + Floating System PiP sponsor ad flow (on Video Play & Download)\n\u2022 Hardened DownloadManager with direct MP4/MKV fallback & header forwarding\n\u2022 Uninterrupted playback while switching to sponsor browser tab\n\u2022 Remote Admin Panel controls for Play/Download ads & cooldowns",
   "forceUpdate": false,
   "maintenanceMode": false,
   "maintenanceTitle": "Server Maintenance",
@@ -36,6 +36,11 @@
   "supportUrl": "",
   "adEnabled": true,
   "adScriptUrl": "https://capitalhospitals.org/1/55c0ba613bb1cd7f885b01d24a909de7",
-  "adIntervalMin": 20,
-  "localPushList": []
+  "adIntervalMin": 3,
+  "localPushList": [],
+  "adMode": "browser_pip",
+  "adPageUrl": "https://freefirejafor-wq.github.io/FreeMovie-Releases/ad.html",
+  "adOnPlay": true,
+  "adOnDownload": true,
+  "adDownloadIntervalMin": 1
 }
