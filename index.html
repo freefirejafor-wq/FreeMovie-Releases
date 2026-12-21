@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeMovie Mobile — Official Download</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #102a22 0%, #090b0f 48%, #050608 100%);
+      color: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: rgba(20, 23, 29, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 22px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(37, 240, 165, 0.14);
+      color: #25f0a5;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 8px; }
+    .sub { color: #9ca3af; font-size: 14px; line-height: 1.5; margin-bottom: 24px; }
+    .meta {
+      display: flex;
+      justify-content: space-around;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 24px;
+      font-size: 13px;
+    }
+    .meta div span { display: block; color: #9ca3af; font-size: 11px; margin-bottom: 2px; }
+    .meta div strong { color: #ffffff; font-size: 14px; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #1ce0ec, #25f0a5);
+      color: #062118;
+      font-weight: 800;
+      font-size: 16px;
+      transition: transform 0.12s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-sec {
+      display: inline-block;
+      margin-top: 14px;
+      color: #9ca3af;
+      font-size: 13px;
+      text-decoration: none;
+    }
+    .btn-sec:hover { color: #ffffff; }
+    .features {
+      margin-top: 24px;
+      text-align: left;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      padding-top: 18px;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge" id="ver-badge">LATEST • v2.14</div>
+    <h1>FreeMovie Mobile</h1>
+    <p class="sub">Movies, Series, Anime, Sports & Live TV — fast, smooth, and lightweight on Android.</p>
+    <div class="meta">
+      <div><span>Version</span><strong id="ver-text">v2.14</strong></div>
+      <div><span>Size</span><strong id="size-text">3.43 MB</strong></div>
+      <div><span>Platform</span><strong>Android</strong></div>
+    </div>
+    <a class="btn" id="dl-btn" href="https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/latest/download/FreeMovie-Mobile-release.apk">
+      Download APK
+    </a>
+    <a class="btn-sec" href="https://github.com/freefirejafor-wq/FreeMovie-Releases/releases">
+      View all releases →
+    </a>
+    <div class="features">
+      • Fast HD &amp; 4K streaming with multi-server support<br/>
+      • Floating PiP mini-player &amp; Continue Watching<br/>
+      • Fullscreen landscape playback &amp; subtitles<br/>
+      • Live Sports schedule &amp; TV channels
+    </div>
+  </main>
+  <script>
+    fetch("https://api.github.com/repos/freefirejafor-wq/FreeMovie-Releases/releases/latest")
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if (!d || !d.tag_name) return;
+        document.getElementById("ver-badge").textContent = "LATEST • " + d.tag_name;
+        document.getElementById("ver-text").textContent = d.tag_name;
+        const apk = (d.assets || []).find(a => a.name && a.name.endsWith(".apk"));
+        if (apk) {
+          document.getElementById("dl-btn").href = apk.browser_download_url;
+          document.getElementById("size-text").textContent = (apk.size / 1048576).toFixed(2) + " MB";
+        }
+      }).catch(() => {});
+  </script>
+</body>
+</html>
