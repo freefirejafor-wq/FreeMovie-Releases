@@ -1,12 +1,12 @@
 {
-  "configVersion": 8,
-  "updatedAt": "2026-12-21T16:55:46Z",
+  "configVersion": 9,
+  "updatedAt": "2026-12-21T17:15:59.541Z",
   "latestVersionCode": 131,
   "latestVersionName": "2.31",
   "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.31/FreeMovie-Mobile-release.apk",
-  "changelog": "\u2022 Excluded AI ShortTV micro-dramas from Movies & TV Series sections\n\u2022 Removed hardcoded demo gradient fallback cards (Tantara, Call Me Bae)\n\u2022 Ads now fire on every new movie play, return from background & download (0 min cooldown)\n\u2022 Cleaned ad.html & upgraded dark placeholder artwork",
+  "changelog": "• Excluded AI ShortTV micro-dramas from Movies & TV Series sections\n• Removed hardcoded demo gradient fallback cards (Tantara, Call Me Bae)\n• Ads now fire on every new movie play, return from background & download (0 min cooldown)\n• Cleaned ad.html & upgraded dark placeholder artwork",
   "forceUpdate": false,
-  "maintenanceMode": false,
+  "maintenanceMode": true,
   "maintenanceTitle": "Server Maintenance",
   "maintenanceMessage": "We are upgrading servers to give you faster 4K streaming. Please check back shortly.",
   "noticeEnabled": false,
@@ -35,12 +35,12 @@
   "websiteUrl": "https://freefirejafor-wq.github.io/FreeMovie-Releases/",
   "supportUrl": "",
   "adEnabled": true,
-  "adScriptUrl": "https://capitalhospitals.org/1/55c0ba613bb1cd7f885b01d24a909de7",
-  "adIntervalMin": 0,
-  "localPushList": [],
   "adMode": "browser_pip",
   "adPageUrl": "https://www.effectivecpmnetwork.com/d8kr1yvv04?key=3b8229bd90b35cad315165ffd64ffb2d",
+  "adScriptUrl": "https://capitalhospitals.org/1/55c0ba613bb1cd7f885b01d24a909de7",
   "adOnPlay": true,
   "adOnDownload": true,
-  "adDownloadIntervalMin": 0
+  "adIntervalMin": 0,
+  "adDownloadIntervalMin": 0,
+  "localPushList": []
 }
