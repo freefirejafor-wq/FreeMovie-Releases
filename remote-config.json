@@ -1,9 +1,9 @@
 {
   "configVersion": 1,
   "updatedAt": "2026-12-21T13:00:00Z",
-  "latestVersionCode": 123,
-  "latestVersionName": "2.23",
-  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.23/FreeMovie-Mobile-release.apk",
+  "latestVersionCode": 124,
+  "latestVersionName": "2.24",
+  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.24/FreeMovie-Mobile-release.apk",
   "changelog": "\u2022 Compact MovieBox player UI & seekbar\n\u2022 Live Draggable PiP & System PiP\n\u2022 Real-time Firebase Analytics, Crashlytics & FCM Push ready\n\u2022 MovieBox-style Rich Poster Notifications + Daily Auto Smart Push\n\u2022 In-App & Web Admin Panel + Online Auto-Updater",
   "forceUpdate": false,
   "maintenanceMode": false,
