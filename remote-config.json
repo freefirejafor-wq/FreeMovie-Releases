@@ -1,10 +1,10 @@
 {
-  "configVersion": 11,
-  "updatedAt": "2026-12-21T17:50:55Z",
+  "configVersion": 12,
+  "updatedAt": "2026-12-21T17:52:10.622Z",
   "latestVersionCode": 132,
   "latestVersionName": "2.32",
   "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.32/FreeMovie-Mobile-release.apk",
-  "changelog": "\u2022 Real-time GitHub API remote config sync (Maintenance Mode ON/OFF updates in ~1 second!)\n\u2022 Auto-upgrades <1080p MovieBox titles by merging 1080p / 4K streams from HDHub4u & MovieLinkBD\n\u2022 Admin Panel configVersion sync fix (never overwrites newer versions)",
+  "changelog": "• Real-time GitHub API remote config sync (Maintenance Mode ON/OFF updates in ~1 second!)\n• Auto-upgrades <1080p MovieBox titles by merging 1080p / 4K streams from HDHub4u & MovieLinkBD\n• Admin Panel configVersion sync fix (never overwrites newer versions)",
   "forceUpdate": false,
   "maintenanceMode": false,
   "maintenanceTitle": "Server Maintenance",
