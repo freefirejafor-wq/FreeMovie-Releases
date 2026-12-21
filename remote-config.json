@@ -1,6 +1,6 @@
 {
-  "configVersion": 9,
-  "updatedAt": "2026-12-21T17:15:59.541Z",
+  "configVersion": 10,
+  "updatedAt": "2026-12-21T17:34:50.758Z",
   "latestVersionCode": 131,
   "latestVersionName": "2.31",
   "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.31/FreeMovie-Mobile-release.apk",
@@ -9,7 +9,7 @@
   "maintenanceMode": true,
   "maintenanceTitle": "Server Maintenance",
   "maintenanceMessage": "We are upgrading servers to give you faster 4K streaming. Please check back shortly.",
-  "noticeEnabled": false,
+  "noticeEnabled": true,
   "noticeId": "notice_v1",
   "noticeTitle": "",
   "noticeMessage": "",
