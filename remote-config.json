@@ -1,6 +1,6 @@
 {
-  "configVersion": 5,
-  "updatedAt": "2026-12-21T16:32:59Z",
+  "configVersion": 6,
+  "updatedAt": "2026-12-21T16:37:28Z",
   "latestVersionCode": 130,
   "latestVersionName": "2.30",
   "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.30/FreeMovie-Mobile-release.apk",
@@ -36,11 +36,11 @@
   "supportUrl": "",
   "adEnabled": true,
   "adScriptUrl": "https://capitalhospitals.org/1/55c0ba613bb1cd7f885b01d24a909de7",
-  "adIntervalMin": 3,
+  "adIntervalMin": 0,
   "localPushList": [],
   "adMode": "browser_pip",
   "adPageUrl": "https://freefirejafor-wq.github.io/FreeMovie-Releases/ad.html",
   "adOnPlay": true,
   "adOnDownload": true,
-  "adDownloadIntervalMin": 1
+  "adDownloadIntervalMin": 0
 }
