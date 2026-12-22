@@ -1,10 +1,10 @@
 {
-  "configVersion": 21,
-  "updatedAt": "2026-12-22T15:10:38Z",
-  "latestVersionCode": 135,
-  "latestVersionName": "2.35",
-  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.35/FreeMovie-Mobile-release.apk",
-  "changelog": "\u2022 Fixed wrong-movie playback: strict exact title + year + series match on MovieLinkBD/HDHub4u fallback & upgrade\n\u2022 Much faster MovieBox start: HDHub4u/MovieLinkBD 1080p/4K lookup moved to non-blocking background\n\u2022 Parallel cross-source fallback & primary MovieBox host priority\n\u2022 All ad settings kept untouched",
+  "configVersion": 22,
+  "updatedAt": "2026-12-22T15:30:46Z",
+  "latestVersionCode": 136,
+  "latestVersionName": "2.36",
+  "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.36/FreeMovie-Mobile-release.apk",
+  "changelog": "\u2022 MovieBox-parity auto trending push notifications (10 min first push, repeats every 3h)\n\u2022 Pre-cached local trending pool seeded on Home load (works even on weak networks)\n\u2022 Rotating MovieBox-style copy + poster BigPicture & right-side thumbnail\n\u2022 Dismiss/swipe notification automatically shows the next movie pick (remotely capped in Admin Panel)",
   "forceUpdate": false,
   "maintenanceMode": false,
   "maintenanceTitle": "Server Maintenance",
@@ -42,5 +42,8 @@
   "adOnDownload": true,
   "adIntervalMin": 0,
   "adDownloadIntervalMin": 0,
-  "localPushList": []
+  "localPushList": [],
+  "autoPushIntervalHours": 3,
+  "enableRePushOnDismiss": true,
+  "maxDismissRePushPerDay": 5
 }
