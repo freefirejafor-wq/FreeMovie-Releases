@@ -1,8 +1,8 @@
 {
-  "configVersion": 26,
-  "updatedAt": "2026-12-27T00:29:08.000Z",
+  "configVersion": 27,
+  "updatedAt": "2026-12-27T01:58:21.417Z",
   "latestVersionCode": 148,
-  "latestVersionName": "2.48",
+  "latestVersionName": "2.49",
   "apkUrl": "https://github.com/freefirejafor-wq/FreeMovie-Releases/releases/download/v2.48/FreeMovie-Mobile-release.apk",
   "changelog": "• Original MovieBox-style 'For You' recommendations now load on every movie, series & TV detail\n• All missing MovieBox Mobile BFF & H5 API endpoints added (seasons, sibling dubs, captions, OTT platforms, rankings)\n• MyFlixBD added as a live source (Bangla, Bangla Dubbed, Bollywood, South, K-Drama & Anime)\n• Android TV edition & 4K playback preserved",
   "forceUpdate": false,
@@ -25,6 +25,9 @@
   "enableSearch": true,
   "enableMiniPip": true,
   "enableAutoDailyPush": true,
+  "autoPushIntervalHours": 3,
+  "enableRePushOnDismiss": true,
+  "maxDismissRePushPerDay": 5,
   "dailyPushHour": 20,
   "regionMode": "auto",
   "apiBaseOverride": "",
@@ -42,8 +45,5 @@
   "adOnDownload": true,
   "adIntervalMin": 0,
   "adDownloadIntervalMin": 0,
-  "localPushList": [],
-  "autoPushIntervalHours": 3,
-  "enableRePushOnDismiss": true,
-  "maxDismissRePushPerDay": 5
+  "localPushList": []
 }
